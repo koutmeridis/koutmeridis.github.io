@@ -19,9 +19,10 @@ Dr Theodore Koutmeridis is a Senior Lecturer in Economics at the University of G
 
 <a href="https://">Unemployment Insurance after Incarceration</a>, submitted, with Y.W.L. Chu and E. Gałecka-Burdziak
 
-<a href="https://">Cream-Skimming and the Wage Structure</a>, submitted.
+<a href="https://">Educational Sorting, Employer Learning and Non-College Entry Wages</a>, submitted.
 
-<a href="https://drive.google.com/open?id=1W2hblijAXs3J9YRlF3dJIGL3FWvhxhsF">Shaking Criminal Incentives</a>, submitted, <a href="https://drive.google.com/file/d/1-S8kFEkcVUZ1M9Mjel5s-hObkYvVLw92">Slides</a>, with Y. Aoki.
+<a href="https://drive.google.com/open?id=1W2hblijAXs3J9YRlF3dJIGL3FWvhxhsF">Disaster Aftermaths:
+Crime Responses to the Kobe Earthquake</a>, submitted, <a href="https://drive.google.com/file/d/1-S8kFEkcVUZ1M9Mjel5s-hObkYvVLw92">Slides</a>, with Y. Aoki-Beattie.
 
 <a href="https://">Learning to Parent: Isolation and the Diffusion of Parenting Practices</a>, new version soon, with P. Dalton, S. Ghosal, S. Ghosh and S. Roy.
 
