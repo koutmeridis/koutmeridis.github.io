@@ -21,7 +21,7 @@ sass:
 
 nav:
  - name: "<small><b>CV</b></small>&nbsp; &nbsp;"
-   link: "cv.pdf"
+   link: "TK_CV.pdf"
  - name: "<small><b>Email</b></small>&nbsp; &nbsp;"
    link: "mailto: Theodore.Koutmeridis@gla.ac.uk"
  - name: "<small><b>Twitter</b></small>&nbsp; &nbsp;"
